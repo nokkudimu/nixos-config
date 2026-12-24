@@ -6,8 +6,6 @@
   home.username = "nokkudimu";
   home.homeDirectory = "/home/nokkudimu";
 
-  home-manager.useGlobalPkgs = true;
-
   programs.git = {
     enable = true;
     settings = {

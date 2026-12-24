@@ -91,6 +91,7 @@
   programs.firefox.enable = true;
   programs.steam.enable = true;
   # Allow unfree packages
+  home-manager.useGlobalPkgs = true;
   nixpkgs.config.allowUnfree = true;
 
   # List packages installed in system profile.
