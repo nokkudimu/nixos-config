@@ -12,12 +12,17 @@
     let
       lib = nixpkgs.lib;
       system = "x86_64-linux";    
-      pkgs = nixpkgs.legacyPackages.${system};
+      pkgs = import nixpkgs {
+        inherit system;
+        allowUnfree = true;
+      };
     in {
       nixosConfigurations = {
         nixos = lib.nixosSystem {
           inherit system;
-          modules = [ ./configuration.nix ];
+          modules = [ 
+            ./configuration.nix
+           ];
       };
     };
       homeConfigurations = {
