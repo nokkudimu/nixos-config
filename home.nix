@@ -6,6 +6,8 @@
   home.username = "nokkudimu";
   home.homeDirectory = "/home/nokkudimu";
 
+  home-manager.useGlobalPkgs = true;
+
   programs.git = {
     enable = true;
     settings = {
@@ -16,6 +18,19 @@
      init.defaultBranch = "main";
    };
   };
+
+  programs.vscode = {
+  enable = true;
+  package = pkgs.vscode; 
+  profiles.default = {
+    extensions = with pkgs.vscode-extensions; [
+      jnoortheen.nix-ide
+    ];
+    userSettings = {
+      "editor.fontSize" = 14;
+    };
+  };
+};
 
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
