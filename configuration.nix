@@ -8,6 +8,7 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ./modules/system/gaming/default.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -89,7 +90,6 @@
 
   # Install firefox.
   programs.firefox.enable = true;
-  programs.steam.enable = true;
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
