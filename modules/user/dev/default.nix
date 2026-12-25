@@ -22,7 +22,7 @@
       ];
       userSettings = {
         "editor.fontSize" = 14;
-        "git.enableSmartCommit": true;
+        "git.enableSmartCommit" = true;
       };
     };
   };
