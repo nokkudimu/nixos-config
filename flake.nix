@@ -8,14 +8,11 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 };
 
-  outputs = { self, nixpkgs, home-manager, ... }:
+  outputs = { self, nixpkgs, home-manager, ... }@inputs:
     let
       lib = nixpkgs.lib;
       system = "x86_64-linux";    
-      pkgs = import nixpkgs {
-        inherit system;
-        allowUnfree = true;
-      };
+      pkgs = nixpkgs.legacyPackages.${system};
     in {
       nixosConfigurations = {
         nixos = lib.nixosSystem {
