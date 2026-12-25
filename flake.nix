@@ -1,6 +1,6 @@
 {
 
-  description = "first flake";
+  description = "Main flake";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
