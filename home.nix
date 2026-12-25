@@ -1,6 +1,11 @@
 { config, lib, pkgs, ... }:
 
 {
+
+  imports = [
+    ./modules/user/dev/default.nix
+  ];
+
   home.username = "nokkudimu";
   home.homeDirectory = "/home/nokkudimu";
 
