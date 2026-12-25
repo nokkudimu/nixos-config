@@ -1,0 +1,1 @@
+nixos config influenced by librephoenix
