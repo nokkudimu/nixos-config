@@ -7,8 +7,8 @@
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     zapret-discord-youtube.url = "github:kartavkun/zapret-discord-youtube";
-    # пакет и модуль должны собираться на вашем nixpkgs, а не тянуть второй
     zapret-discord-youtube.inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

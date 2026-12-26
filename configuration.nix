@@ -10,6 +10,7 @@
       ./hardware-configuration.nix
       ./modules/system/gaming/default.nix
       ./modules/system/zapret/default.nix
+      ./modules/system/browsers/default.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -88,9 +89,6 @@
     #  thunderbird
     ];
   };
-
-  # Install firefox.
-  programs.firefox.enable = true;
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
