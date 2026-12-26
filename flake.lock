@@ -40,7 +40,45 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "zapret-discord-youtube": "zapret-discord-youtube"
+      }
+    },
+    "zapret-discord-youtube": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "zapret-flowseal": "zapret-flowseal"
+      },
+      "locked": {
+        "lastModified": 1797449735,
+        "narHash": "sha256-9ghz9cjaSsFwW/tEhtA5Y85FP336XJZ2f9GxTss/Fnc=",
+        "owner": "kartavkun",
+        "repo": "zapret-discord-youtube",
+        "rev": "455d38f187513931795fc4103d5ada9a0f572d96",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kartavkun",
+        "repo": "zapret-discord-youtube",
+        "type": "github"
+      }
+    },
+    "zapret-flowseal": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795846956,
+        "narHash": "sha256-sTBg7Z8T/byECStN6/ig5dmdG3Ou5AJ9eQwNsU4tnag=",
+        "owner": "Flowseal",
+        "repo": "zapret-discord-youtube",
+        "rev": "d65f224cba6017aac321737dfc7d9e5b77663890",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Flowseal",
+        "repo": "zapret-discord-youtube",
+        "type": "github"
       }
     }
   },
