@@ -10,13 +10,13 @@
   home.username = "nokkudimu";
   home.homeDirectory = "/home/nokkudimu";
 
-  nixpkgs.config ={
-    allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "vscode"
-    ];
-  };
+  #nixpkgs.config ={
+  #  allowUnfreePredicate =
+  #  pkg:
+  #  builtins.elem (lib.getName pkg) [
+  #    "vscode"
+  #  ];
+  #};
 
   home.stateVersion = "26.11"; # Please read the comment before changing.
 

@@ -10,28 +10,40 @@
       url = "github:playreaver/zapret-nixos";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-};
+  };
 
-  outputs = { self, nixpkgs, home-manager, zapret-nixos, ... }@inputs:
+  outputs =
+    {
+      self,
+      nixpkgs,
+      home-manager,
+      zapret-nixos,
+      ...
+    }@inputs:
     let
       lib = nixpkgs.lib;
-      system = "x86_64-linux";    
-      pkgs = nixpkgs.legacyPackages.${system};
-    in {
+      system = "x86_64-linux";
+      pkgs = import nixpkgs {
+        inherit system;
+        config.allowUnfree = true;
+      };
+    in
+    {
       nixosConfigurations = {
         nixos = lib.nixosSystem {
           inherit system;
-          modules = [ 
+          inherit pkgs;
+          modules = [
             ./configuration.nix
             zapret-nixos.nixosModules.default
-           ];
+          ];
+        };
       };
-    };
       homeConfigurations = {
         nokkudimu = home-manager.lib.homeManagerConfiguration {
           inherit pkgs;
           modules = [ ./home.nix ];
+        };
       };
     };
-  };
 }
