@@ -6,10 +6,9 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-    zapret-nixos = {
-      url = "github:playreaver/zapret-nixos";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    zapret-discord-youtube.url = "github:kartavkun/zapret-discord-youtube";
+    # пакет и модуль должны собираться на вашем nixpkgs, а не тянуть второй
+    zapret-discord-youtube.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =
@@ -17,7 +16,7 @@
       self,
       nixpkgs,
       home-manager,
-      zapret-nixos,
+      zapret-discord-youtube,
       ...
     }@inputs:
     let
@@ -35,7 +34,7 @@
           inherit pkgs;
           modules = [
             ./configuration.nix
-            zapret-nixos.nixosModules.default
+            zapret-discord-youtube.nixosModules.withTestTools
           ];
         };
       };
