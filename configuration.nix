@@ -9,6 +9,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ./modules/system/gaming/default.nix
+      ./modules/system/zapret/default.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
