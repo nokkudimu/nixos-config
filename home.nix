@@ -4,6 +4,7 @@
 
   imports = [
     ./modules/user/dev/default.nix
+    ./modules/user/social/default.nix
   ];
 
   home.username = "nokkudimu";
