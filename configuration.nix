@@ -8,9 +8,9 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./modules/system/gaming/default.nix
-      ./modules/system/zapret/default.nix
-      ./modules/system/browsers/default.nix
+      ./modules/system/gaming.nix
+      ./modules/system/zapret.nix
+      ./modules/system/browsers.nix
     ];
 
   # Use the systemd-boot EFI boot loader.

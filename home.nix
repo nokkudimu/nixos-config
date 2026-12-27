@@ -3,8 +3,8 @@
 {
 
   imports = [
-    ./modules/user/dev/default.nix
-    ./modules/user/social/default.nix
+    ./modules/user/dev.nix
+    ./modules/user/social.nix
   ];
 
   home.username = "nokkudimu";
