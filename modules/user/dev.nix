@@ -24,6 +24,7 @@
         "editor.fontSize" = 14;
         "git.enableSmartCommit" = true;
         "git.confirmSync" = false;
+        "explorer.confirmDragAndDrop" = false;
       };
     };
   };
