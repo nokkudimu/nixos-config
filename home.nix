@@ -6,6 +6,7 @@
     ./modules/user/dev.nix
     ./modules/user/social.nix
     ./modules/user/gaming.nix
+    ./modules/user/fastfetch/fastfetch.nix
   ];
 
   home.username = "nokkudimu";
