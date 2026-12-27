@@ -12,8 +12,8 @@
 
   home.stateVersion = "26.11"; # Please read the comment before changing.
 
-  home.packages = [
-
+  home.packages = with pkgs; [
+    spotify
   ];
 
   home.file = {
