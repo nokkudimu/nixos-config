@@ -14,6 +14,7 @@
 
   home.packages = with pkgs; [
     spotify
+    telegram-desktop
   ];
 
   home.file = {

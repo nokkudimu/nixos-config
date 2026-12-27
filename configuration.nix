@@ -5,13 +5,13 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-      ./modules/system/gaming.nix
-      ./modules/system/zapret.nix
-      ./modules/system/browsers.nix
-    ];
+  imports = [
+    # Include the results of the hardware scan.
+    ./hardware-configuration.nix
+    ./modules/system/gaming.nix
+    ./modules/system/zapret.nix
+    ./modules/system/browsers.nix
+  ];
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -27,7 +27,16 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
+
+  # added to make telegram work through task manager link (?)
+  environment.profiles = [
+    "$HOME/.nix-profile"
+    "/etc/profiles/per-user/$USER"
+  ];
 
   # Set your time zone.
   time.timeZone = "Europe/Moscow";
@@ -83,10 +92,13 @@
   users.users."nokkudimu" = {
     isNormalUser = true;
     description = "nokkudimu";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+    ];
     packages = with pkgs; [
       kdePackages.kate
-    #  thunderbird
+      #  thunderbird
     ];
   };
 
