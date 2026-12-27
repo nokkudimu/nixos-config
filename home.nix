@@ -1,4 +1,9 @@
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
 
@@ -20,20 +25,25 @@
   ];
 
   home.file = {
-   
+
   };
 
   home.sessionVariables = {
-    
-  };  
- 
+
+  };
+
   programs.bash = {
     enable = true;
+    initExtra = ''
+      if [[ $- == *i* ]]; then
+        fastfetch
+      fi
+    '';
     shellAliases = {
-     ".." = "cd ..";
-     ll = "ls -l";
-    }; 
-  }; 
- 
+      ".." = "cd ..";
+      ll = "ls -l";
+    };
+  };
+
   programs.home-manager.enable = true;
 }
