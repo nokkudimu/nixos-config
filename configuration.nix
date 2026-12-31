@@ -110,6 +110,7 @@
     zsh
     git
     nixfmt
+    gnome-boxes
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
