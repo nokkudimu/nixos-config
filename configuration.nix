@@ -11,6 +11,7 @@
     ./modules/system/gaming.nix
     ./modules/system/zapret.nix
     ./modules/system/browsers.nix
+    ./modules/system/virtualization.nix
   ];
 
   # Use the systemd-boot EFI boot loader.
@@ -95,6 +96,8 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+      "libvirt"
+      "kvm"
     ];
     packages = with pkgs; [
       kdePackages.kate
@@ -110,7 +113,6 @@
     zsh
     git
     nixfmt
-    gnome-boxes
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
