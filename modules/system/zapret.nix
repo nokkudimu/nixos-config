@@ -9,7 +9,7 @@
 
     gameFilter = "all"; # или "all", "tcp", "udp"
 
-    youtubeWs = null;
+    youtubeWs = "ws-disorder";
 
     ipv6 = false;
 
